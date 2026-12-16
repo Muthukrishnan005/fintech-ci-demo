@@ -1,0 +1,5 @@
+# Ignore everything by default...
+*
+
+# ...except the application artifact. The image only needs the wheel.
+!dist/*.whl

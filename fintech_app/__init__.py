@@ -1,0 +1,1 @@
+"""Simulated fintech transaction service."""

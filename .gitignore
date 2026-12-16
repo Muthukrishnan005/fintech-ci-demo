@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Build output (created by "python -m build", never committed)
+dist/
+build/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+
+# macOS and secrets
+.DS_Store
+.env
